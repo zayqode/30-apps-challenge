@@ -35,7 +35,7 @@ export function validateChallenge(apps: App[], logoFiles: string[], challenge: C
       errors.push(`${label}: logo "${app.logo}" not found in public/logos (upper and lower case matter).`)
     }
 
-    if (!releaseUrl.test(app.release)) {
+    if (app.release && !releaseUrl.test(app.release)) {
       errors.push(
         `${label}: release "${app.release}" must look like https://github.com/${githubUser}/my-app/releases/latest or .../releases/tag/v1.0.0.`,
       )

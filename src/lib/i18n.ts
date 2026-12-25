@@ -16,6 +16,8 @@ const en = {
   downloadLabel: (name: string) => `Download ${name} for Windows`,
   windowsApp: "This app runs on Windows.",
   windowsAppPhone: "Open this page on a PC to install it.",
+  comingSoon: "Coming soon",
+  notAvailable: "The download isn’t available yet. Check back soon!",
   close: "Close",
   profile: "zayqode on GitHub",
 };
@@ -37,6 +39,9 @@ const fr: typeof en = {
   downloadLabel: (name) => `Télécharger ${name} pour Windows`,
   windowsApp: "Cette app est pour Windows.",
   windowsAppPhone: "Ouvre cette page sur un PC pour l’installer.",
+  comingSoon: "Bientôt disponible",
+  notAvailable:
+    "Le téléchargement n’est pas encore disponible. Reviens bientôt !",
   close: "Fermer",
   profile: "zayqode sur GitHub",
 };

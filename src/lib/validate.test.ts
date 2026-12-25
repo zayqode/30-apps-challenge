@@ -42,9 +42,13 @@ describe('validateChallenge', () => {
     'http://github.com/zayqode/timer/releases/latest',
     'https://github.com.evil.com/zayqode/timer/releases/latest',
     'https://example.com/?u=https://github.com/zayqode/timer/releases/latest',
-    '',
+    ' ',
   ])('rejects the release link "%s"', (release) => {
     expect(check({ release })).toEqual([expect.stringContaining('must look like')])
+  })
+
+  it.each([undefined, ''])('accepts an app without a release link (%s)', (release) => {
+    expect(check({ release })).toEqual([])
   })
 
   it('rejects an empty name or description', () => {

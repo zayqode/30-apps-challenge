@@ -9,10 +9,12 @@ import { apps } from '@/data/apps'
 import { colorOfDay } from '@/lib/colors'
 import { getStatus } from '@/lib/day'
 import { useLang } from '@/lib/i18n'
+import { publishedApps } from '@/lib/published'
 import { cn } from '@/lib/utils'
 
 const { githubUser, totalDays } = challenge
 const days = Array.from({ length: totalDays }, (_, i) => i + 1)
+const published = publishedApps(apps)
 const appByDay = new Map(apps.map((app) => [app.day, app]))
 
 function useStatus() {
@@ -44,22 +46,22 @@ export default function App() {
             <h1 className="mt-4 max-w-4xl text-display-md text-balance text-ink md:text-display-xl">{t.title}</h1>
             <div className="mt-6 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1 text-ink md:mt-10">
               <p className="text-display-sm">{statusText}</p>
-              <p className="text-title-sm">{t.published(apps.length)}</p>
+              <p className="text-title-sm">{t.published(published.length)}</p>
             </div>
             <div
               role="progressbar"
               aria-label={t.title}
               aria-valuemin={0}
               aria-valuemax={totalDays}
-              aria-valuenow={apps.length}
-              aria-valuetext={t.published(apps.length)}
+              aria-valuenow={published.length}
+              aria-valuetext={t.published(published.length)}
               className="mt-3 flex gap-0.5 md:gap-1"
             >
-              {days.map((n) => (
+              {days.map((n, i) => (
                 <span key={n} className="h-4 flex-1 rounded-full bg-surface-strong">
-                  {n <= apps.length && (
+                  {published[i] && (
                     <m.span
-                      className={cn('block h-full rounded-full', colorOfDay(n).bg)}
+                      className={cn('block h-full rounded-full', colorOfDay(published[i].day).bg)}
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}
                       transition={{ type: 'spring', stiffness: 400, damping: 16, delay: 0.5 + n * 0.04 }}

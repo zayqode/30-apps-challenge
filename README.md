@@ -4,39 +4,31 @@ Le site du défi : https://zayqode.github.io/30-apps-challenge/
 
 ## Ajouter une app (moins de deux minutes)
 
-### 1. Publier la release de l'app
-
-Dans le dépôt GitHub de l'app (par exemple `zayqode/mon-app`, en public) :
-
-1. Clique sur **Releases**, puis **Draft a new release**.
-2. Dans **Choose a tag**, écris `v1.0.0`, puis clique sur **Create new tag**.
-3. Glisse le fichier `.exe` ou `.msi` dans la zone des fichiers.
-4. Clique sur **Publish release**.
-
-Le lien à garder est `https://github.com/zayqode/mon-app/releases/latest`. Il mène toujours à la dernière version.
-
-### 2. Déposer le logo
+### 1. Déposer le logo
 
 Mets-le dans `public/logos/` : carré, PNG, SVG ou WebP, 256 px de côté suffisent. Exemple : `mon-app.png`.
 
-### 3. Ajouter l'entrée
+### 2. Ajouter l'entrée
 
 Dans `src/data/apps.ts`, ajoute ce bloc avant le `]` final :
 
 ```ts
   {
-    day: 1,
+    day: 3,
     name: 'Mon App',
     description: {
-      en: 'What the app does, in one or two sentences.',
-      fr: `Ce que fait l'app, en une ou deux phrases.`,
+      en: 'What the app does, in one or two short sentences.',
+      fr: 'Ce que fait mon app, en une ou deux phrases courtes.',
     },
     logo: 'mon-app.png',
     release: 'https://github.com/zayqode/mon-app/releases/latest',
   },
 ```
 
-### 4. Pousser
+- **Description** : obligatoire dans les deux langues, 120 caractères environ. Écris les apostrophes `’` et non `'`, qui fermerait le texte.
+- **`release`** : facultatif. Sans cette ligne, l'app porte le badge « Bientôt disponible », son bouton affiche un message et elle ne compte pas dans la progression.
+
+### 3. Pousser
 
 ```powershell
 git add .
@@ -48,7 +40,23 @@ Le site se met à jour tout seul. Tu peux suivre l'avancement dans l'onglet **Ac
 
 **Si l'étape devient rouge dans Actions**, le site en ligne ne change pas. Ouvre-la : le message dit quoi corriger (logo introuvable, jour en double ou hors de 1 à 30, description vide, lien qui n'est pas une release de `zayqode`). Pour vérifier avant de pousser : `npm run build`.
 
-**Pour retirer une app**, supprime son bloc et son logo, puis pousse.
+## Activer le téléchargement d'une app
+
+1. Dans le dépôt GitHub public de l'app (par exemple `zayqode/mon-app`), clique sur **Releases**, puis **Draft a new release**.
+2. Dans **Choose a tag**, écris `v1.0.0`, puis clique sur **Create new tag**.
+3. Glisse le fichier `.exe` ou `.msi` dans la zone des fichiers, puis clique sur **Publish release**.
+4. Dans `src/data/apps.ts`, ajoute la ligne `release` à l'app et pousse :
+
+```ts
+    release: 'https://github.com/zayqode/mon-app/releases/latest',
+```
+
+Le badge disparaît, le bouton ouvre la page de release et la progression avance. Ce lien mène toujours à la dernière version.
+
+## Remplacer un logo ou retirer une app
+
+- **Remplacer un logo** : dépose le nouveau fichier dans `public/logos/`, mets son nom dans `logo`, puis supprime l'ancien. Les logos de Flocolune et de Dropause sont provisoires.
+- **Retirer une app** : supprime son bloc et son logo, puis pousse.
 
 ## Lancer le défi
 
