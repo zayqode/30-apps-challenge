@@ -24,7 +24,7 @@ function validateData(): Plugin {
 
 export default defineConfig({
   // Must match the GitHub repository name.
-  base: '/30-apps-in-30-days/',
+  base: '/30-apps-challenge/',
   plugins: [validateData(), react(), tailwindcss()],
   resolve: { alias: { '@': path('./src') } },
 })

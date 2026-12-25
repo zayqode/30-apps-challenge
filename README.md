@@ -1,6 +1,6 @@
 # 30 Apps Challenge
 
-Le site du défi : https://zayqode.github.io/30-apps-in-30-days/
+Le site du défi : https://zayqode.github.io/30-apps-challenge/
 
 ## Ajouter une app (moins de deux minutes)
 
