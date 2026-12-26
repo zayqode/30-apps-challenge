@@ -8,7 +8,7 @@ export function validateChallenge(apps: App[], logoFiles: string[], challenge: C
   const errors: string[] = []
   const logos = new Set(logoFiles)
   const nameByDay = new Map<number, string>()
-  const releaseUrl = new RegExp(`^https://github\\.com/${githubUser}/[\\w.-]+/releases/(latest|tag/[^/\\s?#]+)$`)
+  const releaseUrl = new RegExp(`^https://github\\.com/${githubUser}/[\\w.-]+/releases/(latest|tag/[^/\\s?#]+|download/[^/\\s?#]+/[^/\\s?#]+\\.(exe|msi))$`)
 
   if (startDate !== '' && parseDate(startDate) === null) {
     errors.push(`startDate "${startDate}" in src/config.ts must be empty or a real date like 2027-01-31.`)
@@ -37,7 +37,7 @@ export function validateChallenge(apps: App[], logoFiles: string[], challenge: C
 
     if (app.release && !releaseUrl.test(app.release)) {
       errors.push(
-        `${label}: release "${app.release}" must look like https://github.com/${githubUser}/my-app/releases/latest or .../releases/tag/v1.0.0.`,
+        `${label}: release "${app.release}" must look like https://github.com/${githubUser}/my-app/releases/latest, .../releases/tag/v1.0.0 or .../releases/download/v1.0.0/my-app.exe (or .msi).`,
       )
     }
   }

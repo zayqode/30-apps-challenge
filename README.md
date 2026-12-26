@@ -53,9 +53,11 @@ Le site se met à jour tout seul. Tu peux suivre l'avancement dans l'onglet **Ac
 
 Le badge disparaît, le bouton ouvre la page de release et la progression avance. Ce lien mène toujours à la dernière version.
 
+Si plusieurs apps partagent le même dépôt, comme `zayqode/30-apps-challenge-apps`, mets plutôt le lien direct du fichier `.exe` ou `.msi` (`…/releases/download/<tag>/<fichier>`). Le bouton lance alors le téléchargement, mais il faut changer ce lien à chaque nouvelle version.
+
 ## Remplacer un logo ou retirer une app
 
-- **Remplacer un logo** : dépose le nouveau fichier dans `public/logos/`, mets son nom dans `logo`, puis supprime l'ancien. Les logos de Flocolune et de Dropause sont provisoires.
+- **Remplacer un logo** : dépose le nouveau fichier dans `public/logos/`, mets son nom dans `logo`, puis supprime l'ancien.
 - **Retirer une app** : supprime son bloc et son logo, puis pousse.
 
 ## Lancer le défi

@@ -6,7 +6,7 @@ export interface App {
   description: { en: string; fr: string }
   /** File name inside public/logos. */
   logo: string
-  /** GitHub release page. Without it, the app is announced as "Coming soon". */
+  /** GitHub release page or direct link to its installer. Without it, the app is announced as "Coming soon". */
   release?: string
 }
 
@@ -19,6 +19,7 @@ export const apps: App[] = [
       fr: 'Fais tomber la neige, la pluie ou des pétales de cerisier sur ton bureau Windows. Les particules s’écartent de ta souris.',
     },
     logo: 'flocolune.svg',
+    release: 'https://github.com/zayqode/30-apps-challenge-apps/releases/download/flocolune-v1.0.0-beta.1/Flocolune_1.0.0-beta.1_x64-setup.exe',
   },
   {
     day: 2,
@@ -27,6 +28,7 @@ export const apps: App[] = [
       en: 'Automatically cuts the silences out of your videos, right on your PC. Free, no account, no watermark.',
       fr: 'Coupe automatiquement les silences de tes vidéos, directement sur ton PC. Gratuit, sans compte ni filigrane.',
     },
-    logo: 'dropause.svg',
+    logo: 'dropause.png',
+    release: 'https://github.com/zayqode/30-apps-challenge-apps/releases/download/dropause-v1.0.0-beta.1/Dropause_1.0.0_x64-setup.exe',
   },
 ]

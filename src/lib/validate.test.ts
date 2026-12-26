@@ -23,6 +23,10 @@ describe('validateChallenge', () => {
     expect(check()).toEqual([])
   })
 
+  it.each(['exe', 'msi'])('accepts a direct link to an .%s installer', (ext) => {
+    expect(check({ release: `https://github.com/zayqode/apps/releases/download/timer-v1.0.0/Timer_1.0.0.${ext}` })).toEqual([])
+  })
+
   it.each(['missing.png', 'Timer.png', ''])('rejects the missing logo "%s"', (logo) => {
     expect(check({ logo })).toEqual([expect.stringContaining('not found in public/logos')])
   })
@@ -39,6 +43,9 @@ describe('validateChallenge', () => {
     'https://github.com/someone/timer/releases/latest',
     'https://github.com/zayqode/timer',
     'https://github.com/zayqode/timer/releases/tag/',
+    'https://github.com/zayqode/timer/releases/download/v1.0.0/',
+    'https://github.com/zayqode/timer/releases/download/v1.0.0/timer.zip',
+    'https://github.com/someone/timer/releases/download/v1.0.0/timer.exe',
     'http://github.com/zayqode/timer/releases/latest',
     'https://github.com.evil.com/zayqode/timer/releases/latest',
     'https://example.com/?u=https://github.com/zayqode/timer/releases/latest',

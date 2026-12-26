@@ -12,7 +12,7 @@ const tile = 'relative h-full min-h-34 w-full overflow-hidden rounded-xl p-2.5 s
 
 const logoUrl = (app: App) => `${import.meta.env.BASE_URL}logos/${encodeURIComponent(app.logo)}`
 
-/** Links to the release page or, while there is none, explains that the download is not ready. */
+/** Links to the release or, while there is none, explains that the download is not ready. */
 function DownloadButton({ app, t }: { app: App; t: Messages }) {
   const [showNotice, setShowNotice] = useState(false)
   const content = (
