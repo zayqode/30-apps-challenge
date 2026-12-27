@@ -31,4 +31,14 @@ export const apps: App[] = [
     logo: 'dropause.png',
     release: 'https://github.com/zayqode/30-apps-challenge-apps/releases/download/dropause-v1.0.0-beta.1/Dropause_1.0.0_x64-setup.exe',
   },
+  {
+    day: 3,
+    name: 'DaPluck',
+    description: {
+      en: 'Turns a list on a website into a table. Click one item, it finds the others and saves everything for Excel.',
+      fr: 'Transforme la liste d’un site en tableau. Clique sur un élément, il trouve les autres et enregistre tout pour Excel.',
+    },
+    logo: 'dapluck.svg',
+    release: 'https://github.com/zayqode/30-apps-challenge-apps/releases/download/dapluck-v1.0.0-beta.1/DaPluck_1.0.0_x64-setup.exe',
+  },
 ]

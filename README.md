@@ -2,6 +2,14 @@
 
 Le site du défi : https://zayqode.github.io/30-apps-challenge/
 
+## Les apps
+
+| Jour | App | Ce qu'elle fait | Télécharger |
+| --- | --- | --- | --- |
+| 1 | **Flocolune** | Fait tomber la neige, la pluie ou des pétales de cerisier sur le bureau Windows | [Installateur Windows](https://github.com/zayqode/30-apps-challenge-apps/releases/download/flocolune-v1.0.0-beta.1/Flocolune_1.0.0-beta.1_x64-setup.exe) |
+| 2 | **Dropause** | Coupe automatiquement les silences des vidéos | [Installateur Windows](https://github.com/zayqode/30-apps-challenge-apps/releases/download/dropause-v1.0.0-beta.1/Dropause_1.0.0_x64-setup.exe) |
+| 3 | **DaPluck** | Transforme la liste d'un site en tableau pour Excel | [Installateur Windows](https://github.com/zayqode/30-apps-challenge-apps/releases/download/dapluck-v1.0.0-beta.1/DaPluck_1.0.0_x64-setup.exe) |
+
 ## Ajouter une app (moins de deux minutes)
 
 ### 1. Déposer le logo
