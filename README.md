@@ -9,6 +9,8 @@ Le site du défi : https://zayqode.github.io/30-apps-challenge/
 | 1 | **Flocolune** | Fait tomber la neige, la pluie ou des pétales de cerisier sur le bureau Windows | [Installateur Windows](https://github.com/zayqode/30-apps-challenge-apps/releases/download/flocolune-v1.0.0-beta.1/Flocolune_1.0.0-beta.1_x64-setup.exe) |
 | 2 | **Dropause** | Coupe automatiquement les silences des vidéos | [Installateur Windows](https://github.com/zayqode/30-apps-challenge-apps/releases/download/dropause-v1.0.0-beta.1/Dropause_1.0.0_x64-setup.exe) |
 | 3 | **DaPluck** | Transforme la liste d'un site en tableau pour Excel | [Installateur Windows](https://github.com/zayqode/30-apps-challenge-apps/releases/download/dapluck-v1.0.0-beta.1/DaPluck_1.0.0_x64-setup.exe) |
+| 4 | **InkTell** | Estime si un texte a été écrit par une IA, sans l'envoyer sur internet | [Installateur Windows](https://github.com/zayqode/30-apps-challenge-apps/releases/download/inktell-v1.0.0-beta.1/InkTell_1.0.0_x64-setup.exe) |
+| 5 | **Refnce** | Transforme la vidéo d'une app en carte de ses écrans, pour un agent de code | [Installateur Windows](https://github.com/zayqode/30-apps-challenge-apps/releases/download/refnce-v1.0.0-beta.1/Refnce_1.0.0_x64-setup.exe) |
 
 ## Ajouter une app (moins de deux minutes)
 

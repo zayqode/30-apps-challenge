@@ -41,4 +41,24 @@ export const apps: App[] = [
     logo: 'dapluck.svg',
     release: 'https://github.com/zayqode/30-apps-challenge-apps/releases/download/dapluck-v1.0.0-beta.1/DaPluck_1.0.0_x64-setup.exe',
   },
+  {
+    day: 4,
+    name: 'InkTell',
+    description: {
+      en: 'Estimates whether a text was written by an AI, right on your PC. It is an estimate, not proof.',
+      fr: 'Estime si un texte a été écrit par une IA, directement sur ton PC. C’est une estimation, pas une preuve.',
+    },
+    logo: 'inktell.svg',
+    release: 'https://github.com/zayqode/30-apps-challenge-apps/releases/download/inktell-v1.0.0-beta.1/InkTell_1.0.0_x64-setup.exe',
+  },
+  {
+    day: 5,
+    name: 'Refnce',
+    description: {
+      en: 'Turns a video of any app into a map of its screens, ready to give to your coding agent as a reference.',
+      fr: 'Transforme la vidéo d’une app en carte de ses écrans, prête à donner comme référence à ton agent de code.',
+    },
+    logo: 'refnce.svg',
+    release: 'https://github.com/zayqode/30-apps-challenge-apps/releases/download/refnce-v1.0.0-beta.1/Refnce_1.0.0_x64-setup.exe',
+  },
 ]
